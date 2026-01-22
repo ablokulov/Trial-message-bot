@@ -1,0 +1,3 @@
+
+PERCENT, COMMENT, FILE = range(3)
+
